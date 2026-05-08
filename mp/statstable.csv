@@ -48,7 +48,7 @@ a0,b1,c2,d3,e4,f5,g6,h7,i8,j9,k10,l11,m12,n13,o14,p15,q16,r17,r18
 46,,weapon_assault,WEAPON_SARITCH,saritch,,menu_mp_weapons_saritch,WEAPON_SARITCH_DESC,reflex fastads dualclip acog grip stalker rangefinder steadyaim sf holo silencer fmj dualoptic extclip_sig gl mms,11,45,,1,primary,,,,1,
 47,,weapon_assault,WEAPON_HK416,hk416,,menu_mp_weapons_hk416,WEAPON_HK416_DESC,reflex fastads dualclip acog grip stalker rangefinder steadyaim sf holo silencer fmj dualoptic extclip gl mms,9,30,class_assault reflex dualclip,1,primary,,,,1,
 48,,weapon_assault,WEAPON_TAR21,tar21,,menu_mp_weapons_tar21,WEAPON_TAR21_DESC,reflex fastads dualclip_fastadd acog grip stalker rangefinder steadyaim sf holo silencer fmj dualoptic extclip gl mms,5,3,class_custom_assault,1,primary,,,,,
-49,,weapon_assault,WEAPON_IW5_ACR,iw5_acr,,menu_mp_weapons_acr,WEAPON_IW5_AR_DESC,,16,1,,1,primary,,,,,
+49,,weapon_assault,WEAPON_IW5_ACR,iw5_acr,,menu_mp_weapons_acr,WEAPON_IW5_AR_DESC,fastads fmj stalker steadyaim reflex holo acog,16,1,,1,primary,,,,,
 50,,,,,,,,,,,,,,,,,,
 51,,,,,,,,,,,,,,,,,,
 52,,,,,,,,,,,,,,,,,,

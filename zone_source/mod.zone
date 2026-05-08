@@ -1,6 +1,7 @@
 >game,T6
 
 include,weaps/rifles
+include,weaps/attachs
 include,materials
 
 soundbank,mod.all
