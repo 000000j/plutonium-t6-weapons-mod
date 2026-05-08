@@ -1,0 +1,9 @@
+﻿zone/
+
+*.bak
+*.tmp
+Thumbs.db
+.DS_Store
+
+*.ff
+*.iwd
