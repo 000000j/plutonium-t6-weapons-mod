@@ -1,6 +1,9 @@
 >game,T6
 
 include,weaps/rifles
+include,materials
 
 soundbank,mod.all
+stringtable,mp/statstable.csv
+rawfile,ui_mp/t6/menus/checkclasses.lua
 localize,localized

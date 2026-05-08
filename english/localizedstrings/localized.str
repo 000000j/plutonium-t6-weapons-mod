@@ -5,4 +5,7 @@ FILENOTES           ""
 REFERENCE           WEAPON_IW5_ACR
 LANG_ENGLISH        "ACR 6.8"
 
+REFERENCE           WEAPON_IW5_AR_DESC
+LANG_ENGLISH        "Fully automatic, all purpose weapon." 
+
 ENDMARKER
