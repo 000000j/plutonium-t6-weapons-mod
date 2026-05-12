@@ -4,7 +4,7 @@ include,weaps/rifles
 include,weaps/attachs
 include,materials
 
-soundbank,mod.all
+soundbank,rifles.all
 stringtable,mp/statstable.csv
 rawfile,ui_mp/t6/menus/checkclasses.lua
 localize,localized
