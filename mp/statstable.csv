@@ -5,7 +5,7 @@ a0,b1,c2,d3,e4,f5,g6,h7,i8,j9,k10,l11,m12,n13,o14,p15,q16,r17,r18
 3,,weapon_pistol,WEAPON_BERETTA93R,beretta93r,,menu_mp_weapons_baretta,WEAPON_BERETTA93R_DESC,reflex_pistol extclip_b23r steadyaim extbarrel fmj dualclip silencer_shotgun tacknife  dw,6,18,class_smg steadyaim,1,secondary,,,,1,
 4,,weapon_pistol,WEAPON_JUDGE,judge,,menu_mp_weapons_judge,WEAPON_JUDGE_DESC,reflex_pistol steadyaim extbarrel fmj dualclip_judge silencer_shotgun tacknife dw,7,30,,1,secondary,,,,1,
 5,,weapon_pistol,WEAPON_FIVESEVEN,fiveseven,,menu_mp_weapons_five_seven,WEAPON_FIVESEVEN_DESC,reflex_pistol extclip_sig steadyaim extbarrel fmj dualclip silencer_shotgun tacknife dw,4,3,class_custom_smg class_custom_sniper,1,secondary,,,,,
-6,,,,,,,,,,,,,,,,,,
+6,,weapon_pistol,WEAPON_T5_1911,t5_m1911,,menu_mp_weapons_m1911,WEAPON_SEMI_PISTOL_DESC,steadyaim extbarrel fmj,9,1,,1,secondary,,,,,
 7,,,,,,,,,,,,,,,,,,
 8,,,,,,,,,,,,,,,,,,
 9,,weapon_pistol,WEAPON_KARD_DW,kard_dw,,menu_mp_weapons_kard,WEAPON_KARD_DW_DESC,,,,,-1,secondary,,,,,

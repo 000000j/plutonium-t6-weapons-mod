@@ -1,10 +1,14 @@
 >game,T6
 
 include,weaps/rifles
+include,weaps/pistols
 include,weaps/attachs
+
 include,materials
 
 soundbank,rifles.all
+soundbank,pistols.all
+
 stringtable,mp/statstable.csv
 rawfile,ui_mp/t6/menus/checkclasses.lua
 localize,localized
