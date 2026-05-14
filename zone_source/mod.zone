@@ -2,12 +2,15 @@
 
 include,weaps/rifles
 include,weaps/pistols
+include,weaps/heavy
+
 include,weaps/attachs
 
 include,materials
 
 soundbank,rifles.all
 soundbank,pistols.all
+soundbank,heavy.all
 
 stringtable,mp/statstable.csv
 rawfile,ui_mp/t6/menus/checkclasses.lua

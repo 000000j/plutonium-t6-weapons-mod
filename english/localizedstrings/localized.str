@@ -14,6 +14,9 @@ LANG_ENGLISH        "M1911"
 REFERENCE           WEAPON_T5_1911_DW
 LANG_ENGLISH        "M1911 Dual Wield"
 
+REFERENCE           WEAPON_T5_M60
+LANG_ENGLISH        "M60"
+
 REFERENCE           WEAPON_IW5_AR_DESC
 LANG_ENGLISH        "Fully automatic, all purpose weapon."
 

@@ -67,7 +67,7 @@ a0,b1,c2,d3,e4,f5,g6,h7,i8,j9,k10,l11,m12,n13,o14,p15,q16,r17,r18
 65,,weapon_lmg,WEAPON_QBB95,qbb95,,menu_mp_weapons_qbb95,WEAPON_QBB95_DESC,holo grip fmj reflex fastads_lmg rangefinder stalker_lmg acog steadyaim_sniper silencer vzoom_lmg extclip_lmg dualoptic rf ir_lmg  ,4,3,,1,primary,,,,1,
 66,,weapon_lmg,WEAPON_LSAT,lsat,,menu_mp_weapons_lsat,WEAPON_LSAT_DESC,holo grip fmj reflex fastads_lmg rangefinder stalker_lmg acog steadyaim_sniper silencer vzoom_lmg extclip dualoptic rf ir_lmg  ,5,12,class_lmg rangefinder fastads fmj,1,primary,,,,1,
 67,,weapon_lmg,WEAPON_HAMR,hamr,,menu_mp_weapons_hamr,WEAPON_HAMR_DESC,holo grip fmj reflex fastads_lmg rangefinder stalker_lmg acog steadyaim_sniper silencer vzoom_lmg extclip_lmg dualoptic rf ir_lmg  ,6,36,,1,primary,,,,1,
-68,,,,,,,,,,,,,,,,,,
+68,,weapon_lmg,WEAPON_T5_M60,t5_m60,,menu_mp_weapons_m60,WEAPON_MK48_DESC,fastads_lmg fmj rf stalker_lmg steadyaim_sniper,7,1,,1,primary,,,,1,
 69,,,,,,,,,,,,,,,,,,
 70,,,,,,,,,,,,,,,,,,
 71,,,,,,,,,,,,,,,,,,
